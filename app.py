@@ -167,7 +167,7 @@ def load_data():
     if file_path is None:
 
         original_file = (
-            "student_dropout_data_30_students_final(1).xlsx"
+            "student_dropout_data_30_students_final.xlsx"
         )
 
         if os.path.exists(original_file):
